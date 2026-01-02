@@ -1,0 +1,8 @@
+{
+  "name": "Mentorship Connect",
+  "description": "A smart mentorship platform connecting Mentors and Mentees using AI-driven matching, real-time messaging, and video conferencing.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
